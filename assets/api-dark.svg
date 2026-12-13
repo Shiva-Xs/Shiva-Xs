@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 228" width="860" height="228" role="img" aria-label="GET /api/v1/engineers/shivateja JSON response">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+      .ln { opacity: 0; animation: lineIn 0.3s ease forwards; }
+      .l1 { animation-delay: 0.10s; }
+      .l2 { animation-delay: 0.22s; }
+      .l3 { animation-delay: 0.34s; }
+      .l4 { animation-delay: 0.46s; }
+      .l5 { animation-delay: 0.58s; }
+      .l6 { animation-delay: 0.70s; }
+      .l7 { animation-delay: 0.82s; }
+      .cur { animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes lineIn { from { opacity: 0; transform: translateX(4px); } to { opacity: 1; transform: none; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      @media (prefers-reduced-motion: reduce) { .ln { animation: none; opacity: 1; } .cur { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="860" height="228" fill="#12151B" stroke="#2A303A" stroke-width="1"/>
+  <rect x="0" y="0" width="860" height="36" fill="#171B22" stroke="#2A303A" stroke-width="1"/>
+
+  <!-- Method badge -->
+  <rect x="16" y="10" width="34" height="16" fill="#E3120B"/>
+  <text class="mono" x="33" y="21.5" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET</text>
+  <text class="mono" x="62" y="22" font-size="12" fill="#8B949E">/api/v1/engineers/shivateja</text>
+  <rect x="786" y="15" width="6" height="6" fill="#3FB950"/>
+  <text class="mono" x="800" y="22" font-size="11.5" font-weight="700" fill="#3FB950">200 OK</text>
+
+  <text class="mono ln l1" x="24" y="64" font-size="12.5" fill="#6E7681">{</text>
+  <text class="mono ln l2" x="44" y="88" font-size="12.5" fill="#E6EDF3"><tspan fill="#8B949E">"role"</tspan>:      <tspan fill="#FF7B72">"Software Engineer"</tspan>,</text>
+  <text class="mono ln l3" x="44" y="112" font-size="12.5" fill="#E6EDF3"><tspan fill="#8B949E">"deployed"</tspan>:  [<tspan fill="#FF7B72">"triggerx.in"</tspan>, <tspan fill="#FF7B72">"app.shrinkr.in"</tspan>, <tspan fill="#FF7B72">"trybuzzcut.pages.dev"</tspan>],</text>
+  <text class="mono ln l4" x="44" y="136" font-size="12.5" fill="#E6EDF3"><tspan fill="#8B949E">"stack"</tspan>:     [<tspan fill="#E6EDF3">"Java 21"</tspan>, <tspan fill="#E6EDF3">"Spring Boot 3"</tspan>, <tspan fill="#E6EDF3">"TypeScript"</tspan>, <tspan fill="#E6EDF3">"PostgreSQL"</tspan>, <tspan fill="#E6EDF3">"Redis"</tspan>],</text>
+  <text class="mono ln l5" x="44" y="160" font-size="12.5" fill="#E6EDF3"><tspan fill="#8B949E">"infra"</tspan>:     [<tspan fill="#E6EDF3">"Azure"</tspan>, <tspan fill="#E6EDF3">"Cloudflare Workers"</tspan>, <tspan fill="#E6EDF3">"Docker"</tspan>],</text>
+  <text class="mono ln l6" x="44" y="184" font-size="12.5" fill="#E6EDF3"><tspan fill="#8B949E">"available"</tspan>: <tspan fill="#E3120B" font-weight="700">true</tspan></text>
+  <g class="ln l7">
+    <text class="mono" x="24" y="208" font-size="12.5" fill="#6E7681">}</text>
+    <rect class="cur" x="44" y="197" width="8" height="13" fill="#E3120B"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 116" width="860" height="116" role="img" aria-label="Shivateja Janjirala, Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 132" width="860" height="132" role="img" aria-label="Shivateja Janjirala, Software Engineer">
   <defs>
-    <clipPath id="ruleClip"><rect x="0" y="114" width="860" height="2"/></clipPath>
+    <clipPath id="ruleClip"><rect x="0" y="109" width="860" height="2"/></clipPath>
     <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#B80F09" stop-opacity="0"/>
       <stop offset="50%" stop-color="#B80F09" stop-opacity="0.88"/>
@@ -51,18 +51,19 @@
     </style>
   </defs>
 
-  <g transform="translate(216, 6) scale(0.76)">
+  <g transform="translate(216, 4) scale(0.76)">
     <path class="spine" pathLength="1" d="M76,26 L26,26 L26,46 L94,74 L94,94 L16,94"/>
     <rect class="sq-a" x="84" y="18" width="20" height="5" fill="#B80F09"/>
     <rect class="sq-b" x="84" y="29" width="20" height="4" fill="#B80F09"/>
     <rect class="sq" x="84" y="16" width="20" height="20" fill="#B80F09"/>
   </g>
 
-  <text class="sans" x="332" y="49" font-size="34" font-weight="800" fill="#1F2328" letter-spacing="-0.8">Shivateja Janjirala</text>
-  <text class="sans" x="333" y="77" font-size="15" font-weight="500" fill="#59636E">Software Engineer · Hyderabad · Remote</text>
+  <text class="sans" x="332" y="47" font-size="34" font-weight="800" fill="#1F2328" letter-spacing="-0.8">Shivateja Janjirala</text>
+  <text class="sans" x="333" y="75" font-size="15" font-weight="500" fill="#59636E">Software Engineer · Hyderabad · Remote</text>
 
-  <line x1="0" y1="115" x2="860" y2="115" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1"/>
+  <!-- Hairline sits at y=110 with 22px empty SVG margin below so text never touches it -->
+  <line x1="0" y1="110" x2="860" y2="110" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1"/>
   <g clip-path="url(#ruleClip)">
-    <rect class="beam" x="0" y="114" width="120" height="2" fill="url(#glint)"/>
+    <rect class="beam" x="0" y="109" width="120" height="2" fill="url(#glint)"/>
   </g>
 </svg>
