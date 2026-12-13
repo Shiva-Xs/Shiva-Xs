@@ -8,7 +8,8 @@
   </picture>
 </a>
 
-**Wondering why you should hire me? This page answers most of your questions** → [**shivateja.dev/hire**](https://shivateja.dev/hire)  
+**Wondering why you should hire me? This page answers most of your questions** → [**shivateja.dev/hire**](https://shivateja.dev/hire) 
+---
 [Portfolio](https://shivateja.dev) · [Book a 15m call](https://cal.com/shivax03/15min) · [Email](mailto:shivateja.janjirala@gmail.com)
 
 </div>
@@ -83,6 +84,6 @@ Java 21 · Spring Boot 3 · TypeScript · Node.js · PostgreSQL · Redis · Clou
 
 <br>
 
-*Precision over noise.*
+*Precision over noise*
 
 </div>
